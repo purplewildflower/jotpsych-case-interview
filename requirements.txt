@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pytest
+pydantic
+ollama
+uvicorn
+fastapi
+
+# Must also run `ollama pull llama2`
